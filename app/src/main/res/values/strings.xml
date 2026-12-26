@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">ReelVault</string>
+    <string name="nav_save">Save</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="hero_kicker">REEL &amp; VIDEO SAVER</string>
+    <string name="hero_title">Drop a link.\nKeep it offline.</string>
+    <string name="hero_subtitle">Save public Instagram Reels and direct MP4 links straight to your gallery in HD.</string>
+
+    <string name="url_input_placeholder">Paste Instagram Reel or MP4 link…</string>
+    <string name="action_paste">Paste Link</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_fetch_reel">Download Video</string>
+    <string name="action_fetching">Finding video…</string>
+    <string name="action_download_video">Download Again</string>
+    <string name="action_open_browser">Open in Browser</string>
+    <string name="action_browser_short">Browser</string>
+    <string name="action_save_cover">Save Cover</string>
+    <string name="action_copy_caption">Copy Caption</string>
+    <string name="action_copy_link">Copy Link</string>
+    <string name="action_open_original">Open Link</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_share">Share</string>
+    <string name="action_play">Play</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_favorite">Favorite</string>
+
+    <string name="clipboard_detected_label">Link found on clipboard</string>
+    <string name="clipboard_use_action">Use</string>
+
+    <string name="active_queue_title">Active Downloads</string>
+    <string name="recent_saves_title">Recent Saves</string>
+    <string name="see_all">See all</string>
+
+    <string name="how_it_works_title">How it works</string>
+    <string name="step_one_title">Copy Link</string>
+    <string name="step_one_desc">Share from Instagram or copy a Reel URL</string>
+    <string name="step_two_title">Preview</string>
+    <string name="step_two_desc">Inspect video info, cover, and caption</string>
+    <string name="step_three_title">Save Offline</string>
+    <string name="step_three_desc">Stored directly in Movies/ReelVault</string>
+
+    <string name="vault_title">Your Vault</string>
+    <string name="vault_search_hint">Search captions, authors, or tags…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_covers">Covers</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="empty_vault_title">Your vault is empty</string>
+    <string name="empty_vault_subtitle">Paste a public Reel link or share one from Instagram to start building your offline library.</string>
+    <string name="empty_vault_cta">Save Your First Reel</string>
+    <string name="empty_filter_title">No matching items</string>
+    <string name="empty_filter_subtitle">Try clearing your search or switching filter tabs.</string>
+
+    <string name="delete_dialog_title">Remove from Vault?</string>
+    <string name="delete_dialog_message">You can remove only the history record or also delete the saved file from your device.</string>
+    <string name="delete_file_option">Also delete saved media file</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_dark">Obsidian Dark</string>
+    <string name="settings_theme_light">Warm Pearl Light</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_downloads">Downloads &amp; Storage</string>
+    <string name="settings_clipboard_title">Auto-detect clipboard links</string>
+    <string name="settings_clipboard_desc">Show a quick banner when an Instagram link is copied</string>
+    <string name="settings_wifi_title">Wi-Fi only downloads</string>
+    <string name="settings_wifi_desc">Pause video transfers when on cellular data</string>
+    <string name="settings_storage_label">Saved Gallery Folder</string>
+    <string name="settings_storage_value">Movies / ReelVault</string>
+    <string name="settings_clear_failed">Clear failed &amp; cancelled history</string>
+    <string name="settings_advanced">Advanced Resolver</string>
+    <string name="settings_resolver_title">Custom Resolver Endpoint</string>
+    <string name="settings_resolver_desc">Optional HTTPS endpoint returning JSON with videoUrl, thumbnailUrl, caption, and author.</string>
+    <string name="settings_about">About &amp; Responsibility</string>
+    <string name="settings_copyright_notice">Only save content you own or have permission to download. ReelVault is an independent tool and is not affiliated with Instagram or Meta.</string>
+    <string name="settings_privacy_badge">Zero storage permissions · Scoped MediaStore</string>
+
+    <string name="cd_hero_backdrop">Abstract cinema studio film strip backdrop</string>
+    <string name="cd_empty_vault">Minimalist frosted glass reel illustration</string>
+    <string name="cd_reel_thumbnail">Reel preview thumbnail</string>
+    <string name="cd_toggle_layout">Toggle grid or list layout</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_mute_toggle">Toggle audio mute</string>
+    <string name="cd_loop_toggle">Toggle repeat playback</string>
+</resources>
